@@ -1,11 +1,9 @@
  <h1>Web Dev Course Home Page</h1>
 
-    <p>
-        Name: Dhavalkumar Patel <br/>
-        Email Id: patel.dha@husky.neu.edu <br/>
-    </p>
-
-    <h2>Required links</h2>
+Name: Dhavalkumar Patel <br/>
+Email Id: patel.dha@husky.neu.edu <br/>
+   
+<h2>Required links</h2>
     <ul>
         <li>
             <a href="project/index.html">Project</a>
