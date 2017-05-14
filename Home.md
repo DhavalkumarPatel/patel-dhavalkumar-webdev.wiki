@@ -1,10 +1,11 @@
 Web Dev Course Home Page
 
-Customize this home page to your linking.
+Name: Dhavalkumar Patel 
+Email Id: patel.dha@husky.neu.edu 
 
 Required links
 
 Project
 Assignment
 Test MongoDB
-Your public repository at GitHub.com
+My GitHub repository
