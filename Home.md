@@ -1,6 +1,6 @@
 Web Dev Course Home Page
 
-Name: Dhavalkumar Patel 
+Name: Dhavalkumar Patel <br/>
 Email Id: patel.dha@husky.neu.edu 
 
 Required links
