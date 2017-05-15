@@ -15,7 +15,4 @@ URL to Web application hosted on Heroku environment: <a href="https://patel-dhav
         <li>
             <a href="https://patel-dhavalkumar-webdev.herokuapp.com/test/index.html">Test MongoDB</a>
         </li>
-        <li>
-            <a href="https://github.com/DhavalkumarPatel/patel-dhavalkumar-webdev.git">My GitHub repository</a>
-        </li>
     </ul>
