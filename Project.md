@@ -1,4 +1,4 @@
-<h2>Project Description</h2>
+<h2>Project Description (Online Finance Management)</h2>
 
 <b>Problem statement</b><br/>
 It is very hard to manage the personal finance of a family nowadays due to various sources of incomes and various kind of expenses. For example, for a family, the income sources might be salary, business, rents, etc. and the expenses can be any shopping, bill payment (gas, electricity, internet, phone), mortgage etc. So the complexity is very high and it becomes very tough to calculate the net amount you have at any particular moment. If we have the idea about the amount we have then we can plan the future and budget accordingly. 
