@@ -19,8 +19,8 @@ Potential domain objects (at least 3)<br/>
 
 Potential human users (at least 3)<br/>
 1 Admin<br/>
-2 Household (Role 1)<br/>
-3 Family Members (Role 2)<br/><br/>
+2 Household (Role 1): the main owner of the family account.<br/>
+3 Family Members (Role 2): member of the family whose finance is managed by household and have some rights to assist the household.<br/><br/>
 
 Goals the user could accomplish using your Website (at least 3)<br/>
 1 User will be able to add the details of their bank accounts, credit cards, etc.<br/>
