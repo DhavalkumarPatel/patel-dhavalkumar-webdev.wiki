@@ -1,1 +1,2 @@
-Design of the project
+<b>UML Diagram</b>
+
