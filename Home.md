@@ -12,7 +12,7 @@ URL to Web application hosted on Heroku environment: <a href="https://patel-dhav
 <h2>Required links</h2>
     <ul>
         <li>
-            <a href="https://patel-dhavalkumar-webdev.herokuapp.com/project/index.html">Project</a>
+            <a href="https://finance-manegement.herokuapp.com/project/#!/">Project</a>
         </li>
         <li>
             <a href="https://patel-dhavalkumar-webdev.herokuapp.com/assignment/index.html">Assignment</a>
